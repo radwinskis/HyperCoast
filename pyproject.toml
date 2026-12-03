@@ -30,6 +30,7 @@ all = [
     "HyperCoast[cloud]",
     "HyperCoast[docs]",
     "HyperCoast[legacy]",
+    "HyperCoast[mineral]",
     "HyperCoast[ml]",
     "HyperCoast[qgis]",
     "HyperCoast[viz]",
@@ -80,6 +81,8 @@ qgis = [
 ]
 
 ml = ["torch", "seaborn", "pytorch-lightning"]
+
+mineral = ["rsabs>=2.0.1"]
 
 docs = [
     "mkdocs",
